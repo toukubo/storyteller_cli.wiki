@@ -60,6 +60,11 @@ FrameworkはDockerに影響を受けた構造をもちます。
 
 
 
+
+
+
+
+
 #### storyteller cli のinstall
 
 ```bash
@@ -78,6 +83,19 @@ most of the configurational variables in .env are for the project-wide configrat
 ### Create and Set Project Frmeworks 
 
 
+
+
+### Model Class Generationと Development Sentences
+
+storytellerでは target projectにおける model classも、Base verbで生成します。
+Base Verbはやや特殊な立ち位置のVerbで、おもに開発者の開発時Storyにて用いられます。（実行時、ユーザーやシステムがたどるSentences=Storyと区別して、開発時の実行手続き郡も「Sentences」に記述します。
+
+
+
+```
+sentence Developer Base Tweets -g 
+```
+frameworkがdao layerと「model」レイヤーなどを定義している
 
 
 
