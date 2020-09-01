@@ -80,21 +80,11 @@ most of the configurational variables in .env are for the project-wide configrat
 
 
 
-### Story for sentences
-If you have Storyfile in the repository root
-```
-story tell -g
-```
 
-
-* Storyteller cli works standalone with local data. 
-If you wanna use storyteller backends, install and configure the storyteller backend tools to your client. It syncs the client nouns, verbs, to your backend.
-
-
-# options
 ## General Optuons 
 -g generation. If you run sentence, story command without -g option it just creates sentence and story to the backend ( or local data repo )
 -f file. It create the generated files into the file/files. 
+-p  placement ( templateのpathに基づき、target_project に配置します）
 
 ## storyteller command options
 story tell -id=:id 
@@ -119,30 +109,14 @@ to the objective  ( and secound_objective ) , use nouns
 
 
 
-
-
-# Environmental variables
-## $VERBBASE
-default: ~/.verbs/
-It contains the verbs. We recommend to do 
-clone https://github.com/toukubo/verbs 
-
-it follows the restful directory path convention.
-
-
-
-
-
-
 ## sentences 
 sentence commands create sentences under the directory. 
-$STORYTELLER_BASE/projects/:project_name/sentences/
 
-Each of the sentences  the json and sentences
+```
+cd core_project
+sentence User Create Tweet -g
+```
 
-The sentence
-
-project_name is REQUIRED to be identical,alphanumeric. usually it assumes the github repository names.
 
 ### Story for sentences
 If you have Storyfile in the repository root
@@ -150,15 +124,6 @@ If you have Storyfile in the repository root
 story tell -g
 
 
-## setup
-
-```bash
-mkdir yourproject_core
-cd yourproject_core
-storyteller init
-```
-
-or just copy and paste the core files. 
 
 ## Usage
 
