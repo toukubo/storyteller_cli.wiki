@@ -6,7 +6,7 @@
 
 ### Create Projects
 
-[airtable のGUIにて](https://airtable.com/tbl7v6WzaMTEIPUMN/viwHViQ1NQTU2lHIk?blocks=bippdj7RuF7Nsn7wu)
+以下は[airtable のGUIにて](https://airtable.com/tbl7v6WzaMTEIPUMN/viwHViQ1NQTU2lHIk?blocks=bippdj7RuF7Nsn7wu)にて実行
 
 1. project name, github urlなどを設定する
 2. core projectを作成する
