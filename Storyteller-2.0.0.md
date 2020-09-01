@@ -6,16 +6,15 @@
 
 ### Create Projects
 
-[airtable のGUIです。](https://airtable.com/tbl7v6WzaMTEIPUMN/viwHViQ1NQTU2lHIk?blocks=bippdj7RuF7Nsn7wu)
+[airtable のGUIにて](https://airtable.com/tbl7v6WzaMTEIPUMN/viwHViQ1NQTU2lHIk?blocks=bippdj7RuF7Nsn7wu)
 
 1. project name, github urlなどを設定する
-2. local environmental setup for the storyteller enable project. projectにstorytellerを有効にする
-3. core projectを作成する
-4. 管理対象プロジェクト（実プロジェクト）を作成する
+2. core projectを作成する
+3. 管理対象プロジェクト（実プロジェクト）を作成する
 
-管理対象プロジェクト：実際のプロジェクト
-the actual project that you wanna run and code. 
-core project : storytellerではあるprojectに関するモデル、
+the actual project that you wanna put the generated code 
+管理対象プロジェクト＝core プロジェクト: storytellerのnouns(
+
 
 in storyteller, we use the models, it's attrutes, features, use cases, scenarios, api specs, and code itself, are managed in the meta way. so those management contents are in the core project. so you have to make this too. 
 
