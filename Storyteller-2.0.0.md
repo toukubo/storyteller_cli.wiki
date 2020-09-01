@@ -12,28 +12,26 @@
 2. core projectを作成する
 3. 管理対象プロジェクト（実プロジェクト）を作成する
 
+storytellerでは、storytellerによるコードジェンレーションしたコードを利用する（配置する）プロジェクトと、modelやsentence、attrやlayerといった「メタプログラミングに必要な、storytellerの実行に必要なプロジェクト」とがあります。後者はtarget_project_name_coreのような名称になることがおおいです。もしあなたがtwitterというプロジェクトをつくっていて、そのためのstoryteller coreプロジェクトが必要ならば、twitter_coreというプロジェクトも作ります。twitterというプロジェクト、twitter_coreというプロジェクトをつくりましょう。
+
 the actual project that you wanna put the generated code 
 管理対象プロジェクト＝core プロジェクト: storytellerのnouns(
 
 
 in storyteller, we use the models, it's attrutes, features, use cases, scenarios, api specs, and code itself, are managed in the meta way. so those management contents are in the core project. so you have to make this too. 
 
-#### storyteller cli のinstall
 
-```bash
-npm install storyteller_cli -g
-```
+## Noun やAttrの作成
 
-#### Config CLI
+//airtableの場合
+1. airtbbleに実際のモデルのテーブル＋属性を作る
+2. Nouns/Attrs テーブルを作る
+3. noun/attr抽出コードを実行 -> nouns/attrsにtable名と属性名が抽出され、作成されます
+4. nouns / attrs を storyteller development 用のairtableの[Nouns](https://airtable.com/tblEw1j4jfL4h4wSJ/viwB4srwJdEUOQ2j4?blocks=bippdj7RuF7Nsn7wu)と[Attrs](https://airtable.com/tbljY71uQZdXGAKBN/viwOBYACJTcABNsCG?blocks=bippdj7RuF7Nsn7wu)にコピペ！してください。
 
-##### what happends internal of this 'init'
 
-1. create .env file in the directory. Create one from the sample.env file.
-2. it set the DEFAULTS from the backend settings. syncing form the stgoryteller backends.
 
-most of the configurational variables in .env are for the project-wide configration, but some variables(e.g, layers) are for the configs. 
 
-### Create and Set Project Frmeworks 
 
 1. Project 画面にて frameworks を新規作成する
 2. 作成したframeworkについて framework.from にbaseとなるframeworkを設定する
@@ -59,6 +57,27 @@ Frameworks has the similar strcturte, influeneced with Docker a lot,
 it can extends the templates layers using "from" based framework.
 in storyteller, the framework is the collectoins of hte template layers. when a framework extneds another frameoworkg using from, similarily to the docker, the framework can use the Templates of the Framework. 
 FrameworkはDockerに影響を受けた構造をもちます。
+
+
+
+#### storyteller cli のinstall
+
+```bash
+npm install storyteller_cli -g
+```
+
+#### Config CLI
+
+##### what happends internal of this 'init'
+
+1. create .env file in the directory. Create one from the sample.env file.
+2. it set the DEFAULTS from the backend settings. syncing form the stgoryteller backends.
+
+most of the configurational variables in .env are for the project-wide configration, but some variables(e.g, layers) are for the configs. 
+
+### Create and Set Project Frmeworks 
+
+
 
 
 ### Story for sentences
